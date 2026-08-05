@@ -140,6 +140,7 @@ Add a license (e.g., MIT) or specify:
 ## Maintainers
 
 - `@Sreenandtr`
+- `@pranav-syntax`
 
 ---
 If you tell me what language/framework this repo uses (or paste the main folder structure + how you run it), I’ll tailor the README with the exact install/run commands and correct sections.
